@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FatimaKhaDB/True/SqlTable/dbo.Student.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|c:\\users\\computer repair\\onedrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\fatimakha\\fatimakha\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13320088-BC6A-442D-B65C-32FE30899941}|FatimaKha\\FatimaKha.csproj|solutionrelative:fatimakha\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "FatimaKha\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Models\\Student.cs",
+              "RelativeToolTip": "FatimaKha\\Models\\Student.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T23:11:53.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-25T23:08:06.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Students\\Delete.cshtml",
+              "RelativeDocumentMoniker": "FatimaKha\\Views\\Students\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Students\\Delete.cshtml",
+              "RelativeToolTip": "FatimaKha\\Views\\Students\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T18:44:39.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Students\\Details.cshtml",
+              "RelativeDocumentMoniker": "FatimaKha\\Views\\Students\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Students\\Details.cshtml",
+              "RelativeToolTip": "FatimaKha\\Views\\Students\\Details.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T17:16:33.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "FatimaKha\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "FatimaKha\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAQwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:43:56.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "FatimaKha\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Models\\Course.cs",
+              "RelativeToolTip": "FatimaKha\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:00:49.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "FatimaKha\\Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Models\\Enrollment.cs",
+              "RelativeToolTip": "FatimaKha\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:59:32.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "FatimaKha\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "FatimaKha\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T17:32:23.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\appsettings.json",
+              "RelativeDocumentMoniker": "FatimaKha\\appsettings.json",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\appsettings.json",
+              "RelativeToolTip": "FatimaKha\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T19:07:58.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnrollmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Controllers\\EnrollmentsController.cs",
+              "RelativeDocumentMoniker": "FatimaKha\\Controllers\\EnrollmentsController.cs",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Controllers\\EnrollmentsController.cs",
+              "RelativeToolTip": "FatimaKha\\Controllers\\EnrollmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:58:29.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "dbo.Student.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FatimaKhaDB/True/SqlTable/dbo.Student.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FatimaKhaDB/True/SqlTable/dbo.Student.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-23T20:25:14.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "FatimaKha\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "FatimaKha\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:59:24.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Program.cs",
+              "RelativeDocumentMoniker": "FatimaKha\\Program.cs",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Program.cs",
+              "RelativeToolTip": "FatimaKha\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:10:32.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FatimaKha\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FatimaKha\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T17:03:25.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FatimaKha\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Computer Repair\\OneDrive\\\u0633\u0637\u062D \u0627\u0644\u0645\u0643\u062A\u0628\\FatimaKha\\FatimaKha\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FatimaKha\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T16:57:38.676Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
